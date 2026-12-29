@@ -811,6 +811,19 @@ nav .nav-button.active {
   font-size: 1.6rem;
 }
 
+.project-card .github-button {
+  align-self: flex-start;
+  width: auto;
+}
+
+.project-card .github-button span {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
 .contact-panel {
   display: grid;
   grid-template-columns: 1.4fr auto;
